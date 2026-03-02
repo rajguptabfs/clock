@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aarav | 3D Motion Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header glass" data-animate="fade-up">
+      <div class="logo">A<span>V</span></div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary" href="#contact">Let's Talk</a>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-content" data-animate="fade-up">
+          <p class="eyebrow">Creative Developer · Motion Designer</p>
+          <h1>
+            Building <span class="grad-text">3D-style</span> digital
+            experiences with a light-tech vibe.
+          </h1>
+          <p>
+            I design futuristic, clean, and interactive websites where smooth
+            motion and depth-driven visuals make products feel alive.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Work</a>
+            <a class="btn btn-ghost" href="#contact">Hire Me</a>
+          </div>
+        </div>
+
+        <div class="hero-orb" data-animate="zoom-in">
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
+          <div class="core"></div>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <h2 data-animate="fade-up">Featured Projects</h2>
+        <div class="card-grid">
+          <article class="project-card glass tilt" data-animate="fade-up">
+            <h3>Nova Finance</h3>
+            <p>
+              A dashboard concept with 3D charts, hover depth, and kinetic
+              transitions for fintech storytelling.
+            </p>
+            <span>UI/UX · WebGL Feel</span>
+          </article>
+          <article class="project-card glass tilt" data-animate="fade-up">
+            <h3>Pulse Fit</h3>
+            <p>
+              Motion-led fitness landing page with dynamic sections and layered
+              parallax cards.
+            </p>
+            <span>Brand Site · Motion UI</span>
+          </article>
+          <article class="project-card glass tilt" data-animate="fade-up">
+            <h3>Neon Commerce</h3>
+            <p>
+              Futuristic ecommerce interface blending soft gradients and floating
+              interaction elements.
+            </p>
+            <span>Frontend · Micro-interactions</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills" id="skills">
+        <h2 data-animate="fade-up">Tech Stack</h2>
+        <div class="chips" data-animate="fade-up">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          <span>Three.js</span><span>GSAP</span><span>Figma</span>
+          <span>React</span><span>Framer Motion</span>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" data-animate="fade-up">
+        <h2>Let's create something futuristic ✨</h2>
+        <p>Drop a message and let's build your next 3D motion website.</p>
+        <a class="btn btn-primary" href="mailto:hello@aarav.dev"
+          >hello@aarav.dev</a
+        >
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
